@@ -6,119 +6,83 @@
 <p align="center"><b>Full Stack Developer • UI/UX Designer • Mobile App Architect</b></p>
 
 <p align="center">
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/your-linkedin-username"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/your-twitter-username"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://github.com/AHMETfarah22"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;UI%2FUX+Designer;Mobile+App+Architect;Clean+Code+Advocate;Let's+Build+Great+Things+%F0%9F%9A%80">
+  <a href="mailto:your-guray0449@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/feed/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/AHMETfarah22"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 ---
 
 # 🧑‍💻 About Me
-<p align="left">
-  - 🚀 Full Stack Developer with strong experience in **Frontend, Backend & Scalable Architecture**.
-  - 🎨 Passionate about **UI/UX**, animations, and modern product design.
-  - 💡 Skilled in **React, Node.js, Python, Mobile Development & Cloud Deployments**.
-  - 🌍 Based in Türkiye · Originally from Somalia.
-  - ⚡ Obsessed with clean code, performance, and user-centric design.
-</p>
+- 🚀 **Full Stack Developer** with a focus on high-performance mobile & web apps.
+- 🎨 Specialist in **UI/UX Design Systems** and smooth animations.
+- ⚡ Currently building **Focus Flow** (AI Productivity) and **Loom** (Social Platform).
+- 🌍 Based in **Türkiye**.
 
-### 📈 Proficiency & Progress
-<p align="left">
-  <img src="https://progress-bar.dev/90/?title=Frontend&color=FF6B6B&width=250"/> 
-  <img src="https://progress-bar.dev/85/?title=Backend&color=4ECDC4&width=250"/> 
-  <img src="https://progress-bar.dev/80/?title=Mobile&color=6A5ACD&width=250"/> 
-  <img src="https://progress-bar.dev/75/?title=UI%2FUX&color=FFD93D&width=250"/> 
-</p>
-
----
-
-# 🚀 Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,vue,flutter,tailwind,html,css" /><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,java,spring,php,cs" /><br>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,firebase,sqlite" /><br>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,nginx" /><br>
-  <img src="https://skillicons.dev/icons?i=figma,xd,photoshop" />
-</p>
+### 🛠️ Skills & Mastery (Always Visible)
+`Frontend`  ● ● ● ● ● ● ● ● ○ ○ `90%`  
+`Backend `  ● ● ● ● ● ● ● ● ○ ○ `85%`  
+`Mobile  `  ● ● ● ● ● ● ● ○ ○ ○ `80%`  
+`Design  `  ● ● ● ● ● ● ● ○ ○ ○ `75%`  
 
 ---
 
 # 📂 Featured Projects
-<table align="center" width="100%" cellpadding="10">
+
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#FF6B6B;">🎯 Focus Flow</h3>
-      <p style="color:#A8B3C7;">AI Powered Productivity App</p>
-      <p style="color:#4ECDC4;"><b>Stack:</b> Next.js · Python · Firebase</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Lead Developer</p>
-      <img src="https://progress-bar.dev/90/?title=Progress&color=FF6B6B&width=250" />
-      <p><a href="https://github.com/your-username/focus-flow" style="color:#4ECDC4;">🔗 Repository</a></p>
+    <td align="left" width="50%" bgcolor="#161B22">
+      <br> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Project-Focus%20Flow-FF6B6B?style=for-the-badge" />
+      <p> &nbsp;&nbsp; <b>AI-Powered Productivity App</b><br>
+      &nbsp;&nbsp; Stack: Flutter, Python, Firebase</p>
+      &nbsp;&nbsp; <code>[█████████-] 90%</code>
+      <br><br>
     </td>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#FFD93D;">📝 Loom</h3>
-      <p style="color:#A8B3C7;">Collaborative Coding Platform</p>
-      <p style="color:#6A5ACD;"><b>Stack:</b> React · Node.js · WebSockets</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Lead Developer</p>
-      <img src="https://progress-bar.dev/82/?title=Progress&color=FFD93D&width=250" />
-      <p><a href="https://github.com/your-username/loom" style="color:#6A5ACD;">🔗 Repository</a></p>
+    <td align="left" width="50%" bgcolor="#161B22">
+      <br> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Project-Loom-FFD93D?style=for-the-badge&logoColor=black" />
+      <p> &nbsp;&nbsp; <b>Discord-like Social Platform</b><br>
+      &nbsp;&nbsp; Stack: React, Node.js, WebSockets</p>
+      &nbsp;&nbsp; <code>[███████---] 75%</code>
+      <br><br>
     </td>
   </tr>
-  <tr><td colspan="2" height="20"></td></tr> <tr>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#4ECDC4;">🟩 EcoTrack</h3>
-      <p style="color:#A8B3C7;">Sustainability Analytics Dashboard</p>
-      <p style="color:#FF6B6B;"><b>Stack:</b> React · Node.js · MongoDB</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Full Stack + UI/UX</p>
-      <img src="https://progress-bar.dev/88/?title=Progress&color=4ECDC4&width=250" />
-      <p>🔗 Repository available soon</p>
+  <tr>
+    <td align="left" width="50%" bgcolor="#161B22">
+      <br> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Project-EcoTrack-4ECDC4?style=for-the-badge&logoColor=black" />
+      <p> &nbsp;&nbsp; <b>Sustainability Analytics</b><br>
+      &nbsp;&nbsp; Stack: React, MongoDB, D3.js</p>
+      &nbsp;&nbsp; <code>[████████--] 85%</code>
+      <br><br>
     </td>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#FFD93D;">🟧 FitJourney</h3>
-      <p style="color:#A8B3C7;">Fitness Companion App</p>
-      <p style="color:#FF6B6B;"><b>Stack:</b> React Native · AWS Amplify</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Solo Developer</p>
-      <img src="https://progress-bar.dev/80/?title=Progress&color=FFD93D&width=250" />
-      <p>🔗 Repository available soon</p>
-    </td>
-  </tr>
-  <tr><td colspan="2" height="20"></td></tr> <tr>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#6A5ACD;">🟦 TaskFlow</h3>
-      <p style="color:#A8B3C7;">Real-time Team Task Manager</p>
-      <p style="color:#FF6B6B;"><b>Stack:</b> Flutter · Firebase</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Lead Developer</p>
-      <img src="https://progress-bar.dev/85/?title=Progress&color=6A5ACD&width=250" />
-      <p>🔗 Repository available soon</p>
-    </td>
-    <td align="center" width="48%" bgcolor="#161B22" style="border-radius:10px;">
-      <h3 style="color:#FF6B6B;">🟪 LocalEats</h3>
-      <p style="color:#A8B3C7;">Map-Based Food Finder</p>
-      <p style="color:#FF6B6B;"><b>Stack:</b> MERN + Mapbox</p>
-      <p style="color:#E6EDF3;"><b>Role:</b> Full Stack</p>
-      <img src="https://progress-bar.dev/85/?title=Progress&color=FF6B6B&width=250" />
-      <p>🔗 Repository available soon</p>
+    <td align="left" width="50%" bgcolor="#161B22">
+      <br> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Project-FitJourney-6A5ACD?style=for-the-badge" />
+      <p> &nbsp;&nbsp; <b>Fitness Tracking App</b><br>
+      &nbsp;&nbsp; Stack: React Native, AWS</p>
+      &nbsp;&nbsp; <code>[████████--] 80%</code>
+      <br><br>
     </td>
   </tr>
 </table>
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 GitHub Activity
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AHMETfarah22&theme=radical&hide_border=true&show_icons=true&title_color=FF6B6B&icon_color=4ECDC4"/>
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=AHMETfarah22&theme=radical&hide_border=true&stroke=FF6B6B&background=0D1117"/>
-</p>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMETfarah22&layout=compact&theme=radical&hide_border=true&title_color=FF6B6B&icon_color=4ECDC4"/>
+  <img src="https://img.shields.io/github/followers/AHMETfarah22?label=Followers&style=for-the-badge&color=FF6B6B&logo=github" />
+  <img src="https://img.shields.io/github/stars/AHMETfarah22?label=Total%20Stars&style=for-the-badge&color=4ECDC4&logo=github" />
+  <img src="https://img.shields.io/github/commit-activity/m/AHMETfarah22?label=Monthly%20Commits&style=for-the-badge&color=6A5ACD&logo=git" />
 </p>
 
 ---
+
+# 🚀 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,nodejs,express,mongodb,postgres,firebase,docker,aws,figma,ps" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B5BFF,100:FF6B6B&height=100&section=footer" width="100%"/>
+</p>
 
 # 🚧 Current Focus
 <table align="center" width="100%">
