@@ -45,9 +45,9 @@ I'm a full-stack developer in Ankara. Most of my work is for [Mode Academy](http
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-light.svg">
-  <img src="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-dark.svg" alt="A snake eating the squares of my contribution graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-dark.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/AHMETfarah22/AHMETfarah22/output/snake-dark.svg?v=1" alt="A snake eating the squares of my contribution graph" width="100%">
 </picture>
 
 <sub>Open to frontend and full-stack roles in Ankara or remote.</sub>
