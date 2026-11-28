@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Ahmed Farah Mohamed, full-stack developer</title>
+  <desc id="d">Ahmed drives a car along an endless winding highway. Signs for Somalia, Bosaso, Garowe, Mogadishu, Türkiye, Çanakkale and Ankara pass by as the road runs on toward a glowing horizon.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1422"/><stop offset="1" stop-color="#13243B"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1D30"/><stop offset="1" stop-color="#0A1422"/>
+    </linearGradient>
+    <radialGradient id="dawn" cx="1000" cy="118" r="260" gradientUnits="userSpaceOnUse">
+      <animate attributeName="cx" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="1000;1000;890;890;1000;1000;1110;1110;1000"/>
+      <stop offset="0" stop-color="#FFB224" stop-opacity=".55"/>
+      <stop offset=".35" stop-color="#FF8A3D" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="asphaltG" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#323C4A"/><stop offset="1" stop-color="#1F2937"/>
+    </linearGradient>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="2" r=".6" fill="#FFFFFF" opacity=".05"/>
+      <circle cx="4" cy="5" r=".5" fill="#000000" opacity=".18"/>
+    </pattern>
+    <linearGradient id="fadeG" x1="0" y1="118" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="340">
+      <rect width="1200" height="340" fill="url(#fadeG)"/>
+    </mask>
+    <style>
+      .name { font: 700 52px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1.2px; fill: #F2F5F8; }
+      .line { font: 400 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #B9C6D6; }
+      .tag  { font: 600 16px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #FFB224; }
+      .s-big   { font: 700 20px 'Segoe UI', 'Segoe UI Emoji', 'Helvetica Neue', Arial, sans-serif; fill: #FFFFFF; }
+      .s-small { font: 600 11px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #DCE6FF; }
+      .plate   { font: 800 11px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #0E1A2B; letter-spacing: 1px; }
+      .centre { stroke-dasharray: 20 18; animation: flow .7s linear infinite; }
+      .edge-flow { stroke-dasharray: 3 26; animation: flow2 .9s linear infinite; }
+      .sign {
+        offset-path: path('M1024 124 L1300 384');
+        offset-rotate: 0deg;
+        animation: pass 16.8s linear infinite;
+      }
+      .grow { animation: grow 16.8s linear infinite; }
+      @keyframes pass {
+        0%   { offset-distance: 0%; opacity: 0; animation-timing-function: cubic-bezier(.75,0,1,1); }
+        3%   { opacity: 1; }
+        25.0% { offset-distance: 100%; opacity: 1; }
+        25.1%, 100% { offset-distance: 100%; opacity: 0; }
+      }
+      @keyframes grow {
+        0%   { transform: scale(.05); animation-timing-function: cubic-bezier(.75,0,1,1); }
+        25.0% { transform: scale(1.7); }
+        25.1%, 100% { transform: scale(1.7); }
+      }
+      .car { animation: sway 24s ease-in-out infinite; }
+      @keyframes sway {
+        0%, 12% { transform: translateX(0) rotate(0deg); }
+        24%, 36% { transform: translateX(-14px) rotate(-1.5deg); }
+        48%, 60% { transform: translateX(0) rotate(0deg); }
+        72%, 84% { transform: translateX(14px) rotate(1.5deg); }
+        100% { transform: translateX(0) rotate(0deg); }
+      }
+      .tail { animation: blink 1.4s ease-in-out infinite; }
+      @keyframes flow  { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 38; } }
+      @keyframes flow2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 29; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+      @media (prefers-reduced-motion: reduce) {
+        .centre, .edge-flow, .tail, .car { animation: none; }
+        .sign, .grow { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#sky)"/>
+    <rect y="118" width="1200" height="222" fill="url(#ground)"/>
+    <rect width="1200" height="340" fill="url(#dawn)"/>
+    <line x1="560" y1="118" x2="1200" y2="118" stroke="#FFB224" stroke-opacity=".35" stroke-width="1"/>
+
+    <g mask="url(#fade)">
+      <path d="M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z" fill="#1A2A3F"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z;M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z;M660 340 C790 258 889.0 168 872 118 L908 118 C970.0 170 1140 252 1270 340 Z;M660 340 C790 258 889.0 168 872 118 L908 118 C970.0 170 1140 252 1270 340 Z;M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z;M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z;M660 340 C790 258 1021.0 168 1092 118 L1128 118 C1102.0 170 1140 252 1270 340 Z;M660 340 C790 258 1021.0 168 1092 118 L1128 118 C1102.0 170 1140 252 1270 340 Z;M660 340 C790 258 955.0 168 982 118 L1018 118 C1036.0 170 1140 252 1270 340 Z"/></path>
+      <path d="M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z" fill="url(#asphaltG)"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 894.0 170 875 118 L905 118 C964.0 170 1120 250 1230 340 Z;M700 340 C820 260 894.0 170 875 118 L905 118 C964.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 1026.0 170 1095 118 L1125 118 C1096.0 170 1120 250 1230 340 Z;M700 340 C820 260 1026.0 170 1095 118 L1125 118 C1096.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z"/></path>
+      <path d="M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z" fill="url(#grain)"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 894.0 170 875 118 L905 118 C964.0 170 1120 250 1230 340 Z;M700 340 C820 260 894.0 170 875 118 L905 118 C964.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z;M700 340 C820 260 1026.0 170 1095 118 L1125 118 C1096.0 170 1120 250 1230 340 Z;M700 340 C820 260 1026.0 170 1095 118 L1125 118 C1096.0 170 1120 250 1230 340 Z;M700 340 C820 260 960.0 170 985 118 L1015 118 C1030.0 170 1120 250 1230 340 Z"/></path>
+      <path d="M712 340 C830 260 962.0 170 986 118" fill="none" stroke="#E8EDF3" stroke-width="3"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M712 340 C830 260 962.0 170 986 118;M712 340 C830 260 962.0 170 986 118;M712 340 C830 260 896.0 170 876 118;M712 340 C830 260 896.0 170 876 118;M712 340 C830 260 962.0 170 986 118;M712 340 C830 260 962.0 170 986 118;M712 340 C830 260 1028.0 170 1096 118;M712 340 C830 260 1028.0 170 1096 118;M712 340 C830 260 962.0 170 986 118"/></path>
+      <path d="M1218 340 C1112 250 1029.0 170 1014 118" fill="none" stroke="#E8EDF3" stroke-width="3"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M1218 340 C1112 250 1029.0 170 1014 118;M1218 340 C1112 250 1029.0 170 1014 118;M1218 340 C1112 250 963.0 170 904 118;M1218 340 C1112 250 963.0 170 904 118;M1218 340 C1112 250 1029.0 170 1014 118;M1218 340 C1112 250 1029.0 170 1014 118;M1218 340 C1112 250 1095.0 170 1124 118;M1218 340 C1112 250 1095.0 170 1124 118;M1218 340 C1112 250 1029.0 170 1014 118"/></path>
+      <path d="M690 340 C812 258 958.0 168 983 118" fill="none" stroke="#FFB224" stroke-width="2.5" stroke-linecap="round" class="edge-flow" opacity=".8"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M690 340 C812 258 958.0 168 983 118;M690 340 C812 258 958.0 168 983 118;M690 340 C812 258 892.0 168 873 118;M690 340 C812 258 892.0 168 873 118;M690 340 C812 258 958.0 168 983 118;M690 340 C812 258 958.0 168 983 118;M690 340 C812 258 1024.0 168 1093 118;M690 340 C812 258 1024.0 168 1093 118;M690 340 C812 258 958.0 168 983 118"/></path>
+      <path d="M1240 340 C1128 250 1032.0 170 1017 118" fill="none" stroke="#FF5A4E" stroke-width="2.5" stroke-linecap="round" class="edge-flow" opacity=".8"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M1240 340 C1128 250 1032.0 170 1017 118;M1240 340 C1128 250 1032.0 170 1017 118;M1240 340 C1128 250 966.0 170 907 118;M1240 340 C1128 250 966.0 170 907 118;M1240 340 C1128 250 1032.0 170 1017 118;M1240 340 C1128 250 1032.0 170 1017 118;M1240 340 C1128 250 1098.0 170 1127 118;M1240 340 C1128 250 1098.0 170 1127 118;M1240 340 C1128 250 1032.0 170 1017 118"/></path>
+      <path d="M965 340 C988 262 998.0 182 1000 118" fill="none" stroke="#FFC94D" stroke-width="4" class="centre"><animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M965 340 C988 262 998.0 182 1000 118;M965 340 C988 262 998.0 182 1000 118;M965 340 C988 262 932.0 182 890 118;M965 340 C988 262 932.0 182 890 118;M965 340 C988 262 998.0 182 1000 118;M965 340 C988 262 998.0 182 1000 118;M965 340 C988 262 1064.0 182 1110 118;M965 340 C988 262 1064.0 182 1110 118;M965 340 C988 262 998.0 182 1000 118"/></path>
+    </g>
+    <ellipse cx="1000" cy="119" rx="40" ry="5" fill="#FFD27A" opacity=".55">
+      <animate attributeName="cx" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.12;.24;.36;.48;.6;.72;.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="1000;1000;890;890;1000;1000;1110;1110;1000"/>
+    </ellipse>
+
+    <!-- signs passing by -->
+    <g class="sign" style="animation-delay:-0.0s"><g class="grow" style="animation-delay:-0.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Somalia</text></g></g>
+    <g class="sign" style="animation-delay:-2.4s"><g class="grow" style="animation-delay:-2.4s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Bosaso</text></g></g>
+    <g class="sign" style="animation-delay:-4.8s"><g class="grow" style="animation-delay:-4.8s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Garowe</text></g></g>
+    <g class="sign" style="animation-delay:-7.2s"><g class="grow" style="animation-delay:-7.2s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Mogadishu</text></g></g>
+    <g class="sign" style="animation-delay:-9.6s"><g class="grow" style="animation-delay:-9.6s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Türkiye</text></g></g>
+    <g class="sign" style="animation-delay:-12.0s"><g class="grow" style="animation-delay:-12.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Çanakkale</text></g></g>
+    <g class="sign" style="animation-delay:-14.4s"><g class="grow" style="animation-delay:-14.4s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Ankara</text></g></g>
+
+    <!-- Ahmed's car, seen from behind -->
+    <g transform="translate(1096 300)">
+      <g class="car">
+        <ellipse cx="0" cy="24" rx="58" ry="8" fill="#000" opacity=".4"/>
+        <rect x="-50" y="6" width="16" height="22" rx="4" fill="#060C16"/>
+        <rect x="34" y="6" width="16" height="22" rx="4" fill="#060C16"/>
+        <path d="M-34 -22 Q-30 -40 -14 -42 L14 -42 Q30 -40 34 -22 Z" fill="#2F6FD0"/>
+        <path d="M-27 -24 Q-24 -36 -12 -37 L12 -37 Q24 -36 27 -24 Z" fill="#0B1626"/>
+        <circle cx="-8" cy="-29" r="6" fill="#3B4A5E"/>
+        <path d="M-17 -24 Q-8 -34 1 -24 Z" fill="#3B4A5E"/>
+        <rect x="-48" y="-24" width="96" height="40" rx="10" fill="#3D8BFF"/>
+        <rect x="-48" y="-6" width="96" height="3" fill="#2F6FD0"/>
+        <rect class="tail" x="-44" y="-17" width="20" height="8" rx="3" fill="#FF5A4E"/>
+        <rect class="tail" x="24" y="-17" width="20" height="8" rx="3" fill="#FF5A4E"/>
+        <rect x="-22" y="0" width="44" height="13" rx="2" fill="#F2F5F8" stroke="#0E1A2B" stroke-width="1"/>
+        <text x="0" y="10.5" text-anchor="middle" class="plate">AHMED</text>
+      </g>
+    </g>
+
+    <text x="64" y="132" class="name">Ahmed Farah Mohamed</text>
+    <text x="64" y="180" class="line">From Somalia to Ankara, building learning</text>
+    <text x="64" y="210" class="line">platforms for students. The road keeps going.</text>
+    <text x="64" y="266" class="tag">Full-stack developer, Ankara</text>
+  </g>
+</svg>
