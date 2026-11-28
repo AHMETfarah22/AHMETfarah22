@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-circuit.svg" width="100%" alt="Ahmed Farah Mohamed, full-stack developer. A small robot drives laps around a race track.">
+<img src="assets/banner-road.svg" width="100%" alt="Ahmed Farah Mohamed, full-stack developer. A highway starts at a Somalia sign, passes Ankara and keeps going toward the horizon.">
 
 <a href="https://modeacademy.tr">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FFB224&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+Ankara;I+build+robot+labs+and+project+academies;React+%C2%B7+Node.js+%C2%B7+Laravel+%C2%B7+Three.js;Open+to+frontend+and+full-stack+roles" alt="Full-stack developer in Ankara. I build robot labs and project academies. React, Node.js, Laravel, Three.js. Open to frontend and full-stack roles.">
