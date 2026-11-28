@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Ahmed Farah Mohamed, full-stack developer</title>
-  <desc id="d">Ahmed drives a car along an endless winding highway. Signs for Somalia, Bosaso, Garowe, Mogadishu, Türkiye, Çanakkale and Ankara pass by as the road runs on toward a glowing horizon.</desc>
+  <desc id="d">Ahmed drives a car along an endless winding highway. Signs for Somalia, Bosaso, Garowe, Mogadishu, Kenya, Ethiopia, the UAE, Türkiye, Çanakkale, Ankara, the United Kingdom and Canada pass by as the road runs on toward a glowing horizon.</desc>
   <defs>
     <clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
@@ -38,21 +38,32 @@
       .centre { stroke-dasharray: 20 18; animation: flow .7s linear infinite; }
       .edge-flow { stroke-dasharray: 3 26; animation: flow2 .9s linear infinite; }
       .sign {
-        offset-path: path('M1024 124 L1300 384');
+        offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384');
         offset-rotate: 0deg;
-        animation: pass 16.8s linear infinite;
+        animation: pass 24.0s linear infinite, bend 24s linear infinite;
       }
-      .grow { animation: grow 16.8s linear infinite; }
+      @keyframes bend {
+        0.0% { offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        12.0% { offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        24.0% { offset-path: path('M914 124 C996.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        36.0% { offset-path: path('M914 124 C996.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        48.0% { offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        60.0% { offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        72.0% { offset-path: path('M1134 124 C1128.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        84.0% { offset-path: path('M1134 124 C1128.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+        100.0% { offset-path: path('M1024 124 C1062.0 182 1150 262 1300 384'); animation-timing-function: cubic-bezier(.45,0,.55,1); }
+      }
+      .grow { animation: grow 24.0s linear infinite; }
       @keyframes pass {
         0%   { offset-distance: 0%; opacity: 0; animation-timing-function: cubic-bezier(.75,0,1,1); }
         3%   { opacity: 1; }
-        25.0% { offset-distance: 100%; opacity: 1; }
-        25.1%, 100% { offset-distance: 100%; opacity: 0; }
+        17.5% { offset-distance: 100%; opacity: 1; }
+        17.6%, 100% { offset-distance: 100%; opacity: 0; }
       }
       @keyframes grow {
         0%   { transform: scale(.05); animation-timing-function: cubic-bezier(.75,0,1,1); }
-        25.0% { transform: scale(1.7); }
-        25.1%, 100% { transform: scale(1.7); }
+        17.5% { transform: scale(1.7); }
+        17.6%, 100% { transform: scale(1.7); }
       }
       .car { animation: sway 24s ease-in-out infinite; }
       @keyframes sway {
@@ -94,13 +105,18 @@
     </ellipse>
 
     <!-- signs passing by -->
-    <g class="sign" style="animation-delay:-0.0s"><g class="grow" style="animation-delay:-0.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Somalia</text></g></g>
-    <g class="sign" style="animation-delay:-2.4s"><g class="grow" style="animation-delay:-2.4s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Bosaso</text></g></g>
-    <g class="sign" style="animation-delay:-4.8s"><g class="grow" style="animation-delay:-4.8s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Garowe</text></g></g>
-    <g class="sign" style="animation-delay:-7.2s"><g class="grow" style="animation-delay:-7.2s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Mogadishu</text></g></g>
-    <g class="sign" style="animation-delay:-9.6s"><g class="grow" style="animation-delay:-9.6s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Türkiye</text></g></g>
-    <g class="sign" style="animation-delay:-12.0s"><g class="grow" style="animation-delay:-12.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Çanakkale</text></g></g>
-    <g class="sign" style="animation-delay:-14.4s"><g class="grow" style="animation-delay:-14.4s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Ankara</text></g></g>
+    <g class="sign" style="animation-delay:-0.0s, 0s"><g class="grow" style="animation-delay:-0.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Somalia</text></g></g>
+    <g class="sign" style="animation-delay:-2.0s, 0s"><g class="grow" style="animation-delay:-2.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Bosaso</text></g></g>
+    <g class="sign" style="animation-delay:-4.0s, 0s"><g class="grow" style="animation-delay:-4.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Garowe</text></g></g>
+    <g class="sign" style="animation-delay:-6.0s, 0s"><g class="grow" style="animation-delay:-6.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Mogadishu</text></g></g>
+    <g class="sign" style="animation-delay:-8.0s, 0s"><g class="grow" style="animation-delay:-8.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-48" y="-112" width="96" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Kenya</text></g></g>
+    <g class="sign" style="animation-delay:-10.0s, 0s"><g class="grow" style="animation-delay:-10.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-67" y="-112" width="134" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Ethiopia</text></g></g>
+    <g class="sign" style="animation-delay:-12.0s, 0s"><g class="grow" style="animation-delay:-12.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-48" y="-112" width="96" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">UAE</text></g></g>
+    <g class="sign" style="animation-delay:-14.0s, 0s"><g class="grow" style="animation-delay:-14.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-61" y="-112" width="121" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Türkiye</text></g></g>
+    <g class="sign" style="animation-delay:-16.0s, 0s"><g class="grow" style="animation-delay:-16.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-73" y="-112" width="146" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Çanakkale</text></g></g>
+    <g class="sign" style="animation-delay:-18.0s, 0s"><g class="grow" style="animation-delay:-18.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="40" rx="5" fill="#0F6B3E" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-85" text-anchor="middle" class="s-big">Ankara</text></g></g>
+    <g class="sign" style="animation-delay:-20.0s, 0s"><g class="grow" style="animation-delay:-20.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-105" y="-112" width="209" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">United Kingdom</text></g></g>
+    <g class="sign" style="animation-delay:-22.0s, 0s"><g class="grow" style="animation-delay:-22.0s"><rect x="-2.5" y="-72" width="5" height="72" fill="#8A9BB0"/><rect x="-55" y="-112" width="109" height="48" rx="5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/><text x="0" y="-97" text-anchor="middle" class="s-small">Welcome to</text><text x="0" y="-76" text-anchor="middle" class="s-big">Canada</text></g></g>
 
     <!-- Ahmed's car, seen from behind -->
     <g transform="translate(1096 300)">
