@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Ahmed Farah Mohamed, full-stack developer. A small robot drives laps around a race track.">
+  <img src="assets/banner-circuit.svg" width="100%" alt="Ahmed Farah Mohamed, full-stack developer. A small robot drives laps around a race track.">
 </p>
 
 I'm a full-stack developer in Ankara. Most of my work is for [Mode Academy](https://modeacademy.tr), where students learn coding, robotics and design and build projects for TEKNOFEST and TÜBİTAK. I build the platforms they use, from the robot lab to the competition tracker. I also run [AFM Coding](https://afmcoding.com), a small studio that designs and ships websites for clients.
